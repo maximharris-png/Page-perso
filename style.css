@@ -1,0 +1,40 @@
+/* Page personnelle — styles.
+   Mardi : typographie, couleurs, espacements (« CSS from scratch »).
+   Jeudi : mise en page mobile first avec Flexbox ou Grid (« Layout Lab »). */
+* {
+   box-sizing: border-box;
+}
+
+:root{
+   --coleur-titre:#5f727a ;
+   --coleur-déco: rgb(50, 50, 124);
+}
+
+body{
+   background-color: wheat;
+   font-size: 120%;
+   margin: auto;
+}  
+h1{
+   color: var(--coleur-titre);
+   text-align: center;
+   text-decoration: underline dashed var(--coleur-déco)
+}
+
+#dino{
+   border-radius: 50%;
+   width: 200px;
+   margin: auto;
+   display: block;
+}
+
+h2{
+   color: var(--coleur-titre);
+   text-align: center;
+   text-decoration: underline wavy red;
+}
+
+td, th{
+   border-bottom: solid 1px;
+   border-right: solid 1px;
+   }
