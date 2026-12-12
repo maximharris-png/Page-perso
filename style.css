@@ -14,16 +14,22 @@ body{
    background-color: wheat;
    font-size: 120%;
    margin: auto;
-}  
-h1{
-   color: var(--coleur-titre);
-   text-align: center;
-   text-decoration: underline dashed var(--coleur-déco)
+}
+
+#bare_de_nav{
+   display: flex;
+   justify-content: space-evenly;
+   position: sticky;
+   top: 0;
+}
+
+#bare_de_nav a{
+   text-decoration: none;
 }
 
 #dino{
    border-radius: 50%;
-   width: 200px;
+   width: 100%;
    margin: auto;
    display: block;
 }
@@ -34,7 +40,31 @@ h2{
    text-decoration: underline wavy red;
 }
 
-td, th{
-   border-bottom: solid 1px;
-   border-right: solid 1px;
-   }
+.compétences {
+   display: flex;
+   gap: 25%;
+   background-color: rgb(214, 127, 255);
+   border: pink solid 0.23cm;
+   border-radius: 23px;
+   padding-left: 10px;
+}
+
+.compétences li{
+   list-style-type: square; 
+}
+
+.les_projets{
+   width: 50%;
+   text-align: center;
+}
+
+th, td{
+   border-bottom: solid cadetblue 0.5px;
+}
+
+fieldset{
+   display: flex;
+   flex-direction: column;
+   gap: 5px;
+   border: var(--coleur-déco) solid 5px;
+}

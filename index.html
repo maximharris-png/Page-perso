@@ -9,65 +9,74 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Max — Développeur web en formation</title>
     <link rel="stylesheet" href="style.css">
+        <header>
+      <nav id="bare_de_nav"> 
+        <h1>Max — Développeur web en formation</h1>
+        <a href="#lien-1"> lien_1 </a>
+        <a href="lien-2"> lien_2 </a>
+        <a href="lien-3"> lien_3 </a>
+        <a href="lien-4"> lien_4 </a>    
+  </nav>
+    </header>
   </head>
   <body>
-    <header>
-      <h1>Max — Développeur web en formation</h1>
-    </header>
+<ol style="line-height: 30px;">
+      <li> <a href="#accueil"> propos de moi : </a> d’où je viens, pourquoi j’ai choisi le développement web et ce que j’aime faire </li>
+      <li> <a href="#apprends"> que j’apprends : </a>   uniquement les compétences que j’ai réellement mises en pratique </li>
+      <li> <a href="#projets"> Mes réalisations : </a> un à trois liens, même s’il s’agit de petits projets. Par exemple, le composant réalisé durant la semaine 5 ou un exercice publié en ligne. Cette section s’enrichira au fur et à mesure de mes projets. </li>
+      <li> <a href="#contact"> Me contacter : </a> pour me contacter </li>
+    </ol>
     <img id="dino" src="BTD.jpg" alt="bonny the dinosaure">
       <main>
   <section id="accueil">
   <h2>À propos</h2>
-  <p> Je suis en formation de développeur web. Cette page va servez de portfolio pour ma recherche de stage. Vous trouverez ici une page divisée en 4 sections : </p>
-  <nav id="nav"> 
-    <ol>
-      <li> <a href="#accueil"> propos de moi : </a> d’où je viens, pourquoi j’ai choisi le développement web et ce que j’aime faire </li>
-      <li> <a href="#apprends"> que j’apprends : </a>   uniquement les compétences que j’ai réellement mises en pratique </li>
-      <li> <a href="#projets"> Mes réalisations :</a> un à trois liens, même s’il s’agit de petits projets. Par exemple, le composant réalisé durant la semaine 5 ou un exercice publié en ligne. Cette section s’enrichira au fur et à mesure de mes projets. </li>
-      <li> <a href="#contact"> Me contacter </a> </li>
-    </ol>
-  </nav>
- <section id="accueil">
-  <h3> Dans cette section, je vais vous parler un peu de moi.</h3>
-  <p> Salut ! Je viens d’Espagne, où je travaillais comme barman. J’ai toujours été intéressé par la création de sites web, que ce soit pour moi-même ou pour les autres. Alors, j’ai sauté dans le premier avion qui m’a conduit jusqu’à Dinard, où j’ai commencé mon parcours pour obtenir un diplôme en conception web. <br><br>
-Mon rêve, un jour, est de créer ma propre entreprise et de devenir riche pour pouvoir voyager à travers le monde !</p>
+  <p> Je suis en formation de développeur web. Cette page va servez de portfolio pour ma recherche de stage. Vous trouverez ici une page divisée en 4 sections : <del> un section </del> sur moi; mes compétences; mes projets et un formulaire pour me contacter <b> ceci n'est pas fonctionnel, c'est que pour être beau </b> <br> Dans cette section, je vais vous parler un peu de moi ==> <br><br>  Salut ! Je viens d’Espagne, où je travaillais comme barman. J’ai toujours été intéressé par la création de sites web, que ce soit pour moi-même ou pour les autres. Alors, j’ai sauté dans le premier avion qui m’a conduit jusqu’à Dinard, où j’ai commencé mon parcours pour obtenir un diplôme en conception web. <mark>Mon rêve, un jour, est de créer ma propre entreprise et de devenir riche pour pouvoir voyager à travers le monde ! </mark> </p> <p> <i> cette histoire est inventer </i></p>
  </section>
  <section id="apprends">
-  <h3> Mes compétences</h3>
-  <p> Voici qu'est que je sais fais : ce catogorie va être divisée en deux
-    <ul>
-      <li> les languages </li>
-      <li> les logiciels </li>
-    </ul>
-  </p>
-  <table>
-    <tr>
-      <th> les languages </th>
-    </tr>
-    <tr> 
-      <td> <abbr title="HyperText Markup Line"> HTML </abbr></td>
-      <td> <abbr title="Cascade Style sheet"> CSS </abbr> </td>
-      <td> Les bases en <abbr title="JavaScript"> JS </abbr> </td>
-    </tr>
-    <tr>
-      <th> les logiciels </th>
-    </tr>
-    <tr>
-      <td> Github </td>
-      <td> les commandes Git </td>
-    </tr>
-  </table>     
+  <h2> Mes compétences</h2>
+  <p> Voici qu'est que je sais fais : ce catogorie va être divisée en deux : les languages/texte et les logiciels. </p>
+  <div class="compétences">
+      <div class="column">
+        <h3> les languages : </h3>
+          <ul> 
+            <li> <abbr title="HyperText Markup Line"> HTML </abbr> </li>
+            <li> <abbr title="Cascade Style sheet"> CSS </abbr> </li>
+            <li> Les bases en <abbr title="JavaScript"> JS </abbr> </li>
+            <li> Markdown texte </li>
+          </ul>
+      </div>
+      <div class="column">
+        <h3> les logiciels : </h3>
+          <ul>
+            <li> Github </li>
+            <li> les commandes Git </li>
+            <li> le cannard </li>
+            <li></li>
+        </ul>
+    </div>
+  </div>     
 </section>
 <section id="projets">
-  <h3> projects </h3>
-    <ul>
-      <li> <a href="projet_1.html"> Projet 1</a></li>
-      <li> <a href="projet_2.html"> Projet 2</a></li>
-      <li> <a href="projet_3.html"> Projet 3</a></li>
-    </ul>
+  <h2> Les projects </h2>
+  <table class="les_projets">
+    <th> projets </th>
+    <th> les liens </th>
+    <tr>
+      <td> projet N°1 </td>
+      <td> <a href="projet_1.html"> projet_1 </a> </td>
+    </tr>
+    <tr>
+      <td> projet N°2 </td>
+      <td> <a href="projet_2.html"> projet_2 </a> </td>
+    </tr>
+    <tr>
+      <td> projet N°3 </td>
+      <td> <a href="projet_3"> projet_3 </a> </td>
+    </tr>
+  </table>
 </section>
 <section id="contact">
-  <h3> Me contacter </h3>
+  <h2> Me contacter </h2>
     <p>Ce formulaire est non fonctionnel : il ne transmet pas les messages.</p>
       <form>
         <fieldset>
@@ -84,7 +93,7 @@ Mon rêve, un jour, est de créer ma propre entreprise et de devenir riche pour 
 </section>
 </main>
 <footer>
-  <p> Max </p>
+  <p style="text-align: center;"> Cette page était créer juste pour le fun, <br> ne prends pas au serieux ==> creation d'un éleve en formation <abbr title="Développement Web et Web Mobile"> DDWM </abbr> </p>
 </footer>
 </body>
 </html>
